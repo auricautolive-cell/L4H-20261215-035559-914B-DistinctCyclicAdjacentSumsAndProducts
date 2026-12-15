@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-035559-914B-DistinctCyclicAdjacentSumsAndProducts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6b12509f275610bc285f243c096a3ee006d3c646183452fa0d0eb8addcc4d0b0",
+      "source": {
+        "revision": "df44e023f8cbef99039289238774fd6689c43d1d",
+        "path": "README.md",
+        "sha256": "e6827da3273c82228e8bb26b8ce74256465ad3c3bfef95fb7d9bd1eeb0bcd995",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "p. 12, Conjecture 3.10(i).",
+        "prior_credit": "Zhi-Wei Sun, Remark 3.10, proves part (i) for the initial interval of positive integers of odd size by using the increasing cyclic order."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove or disprove the following assertion. For every such $A$, there is a circular permutation $(a_1,\\ldots,a_n)$ of all its elements. Set $a_{n+1}=a_1$. For $1\\le i\\le n$, the sums $a_i+a_{i+1}$ are pairwise distinct, and the products $a_i a_{i+1}$ are pairwise distinct in the same permutation.",
+          "title": "Sun’s Conjecture 3.10(i) on distinct cyclic adjacent sums and products",
+          "value": "This asks when one cyclic ordering of a finite real set can avoid collisions in both its adjacent sums and its adjacent products."
+        },
+        "zh": {
+          "statement": "证明或否证下述断言。对每个这样的 $A$，都存在一个由全部元素组成的循环排列 $(a_1,\\ldots,a_n)$。令 $a_{n+1}=a_1$，则对 $1\\le i\\le n$，相邻和 $a_i+a_{i+1}$ 两两互异，且同一排列中的相邻积 $a_i a_{i+1}$ 也两两互异。",
+          "title": "孙智伟猜想 3.10(i) 关于循环相邻和与相邻积各自互异",
+          "value": "固定同一个循环排列，考察有限实数集的相邻和与相邻积能否分别避免重复。"
+        }
+      }
+    }
+  }
 }
